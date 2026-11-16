@@ -1,0 +1,19 @@
+deployments/tempo.json
+  s_3aa7922e3a8d0b::t_adef5038ee43df 1-32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "7ded784698d5bea9982eeea4904ea4751c96f787",
+  "prompts": {},
+  "sessions": {
+    "s_3aa7922e3a8d0b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "12f5bfa1-a918-4a3e-98cb-edbb2a8744cd",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "AlbertoCentonze <11707683+AlbertoCentonze@users.noreply.github.com>"
+    }
+  }
+}
